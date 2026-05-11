@@ -2,7 +2,7 @@
 
 # Hafiz Muhammad Umair
 
-### Associate AI Engineer | Generative AI | Voice AI | LLM Systems
+### AI Engineer | Generative AI | Voice AI | LLM Systems
 
 I build production-focused AI systems including real-time voice calling agents, LLM-powered data interfaces, RAG applications, AI chatbots, and machine learning prototypes.
 
