@@ -26,17 +26,22 @@ Highly motivated Associate AI Engineer with hands-on experience building Generat
 <div align="center">
 
 ![Python](https://img.shields.io/badge/Python-153243?style=for-the-badge&logo=python&logoColor=FFD43B)
+![Data Analysis](https://img.shields.io/badge/Data%20Analysis-264653?style=for-the-badge)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0E7C7B?style=for-the-badge&logo=fastapi&logoColor=white)
 ![OpenAI SDK](https://img.shields.io/badge/OpenAI%20SDK-153243?style=for-the-badge&logo=openai&logoColor=white)
 ![LiveKit](https://img.shields.io/badge/LiveKit-0E7C7B?style=for-the-badge&logo=webrtc&logoColor=white)
+![Voice Agent LiveKit](https://img.shields.io/badge/Voice%20Agent-LiveKit-E76F51?style=for-the-badge)
 ![LangChain](https://img.shields.io/badge/LangChain-264653?style=for-the-badge&logo=chainlink&logoColor=white)
 ![RAG](https://img.shields.io/badge/RAG-E76F51?style=for-the-badge)
 ![NLP](https://img.shields.io/badge/NLP-2A9D8F?style=for-the-badge)
+![CNN](https://img.shields.io/badge/CNN-153243?style=for-the-badge)
 ![OpenCV](https://img.shields.io/badge/OpenCV-153243?style=for-the-badge&logo=opencv&logoColor=white)
 ![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F4A261?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-0E7C7B?style=for-the-badge&logo=mongodb&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-2A9D8F?style=for-the-badge)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F4A261?style=for-the-badge&logo=jupyter&logoColor=white)
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-153243?style=for-the-badge)
+![OpenClaw](https://img.shields.io/badge/OpenClaw-264653?style=for-the-badge)
 
 </div>
 
