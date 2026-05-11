@@ -47,7 +47,7 @@ Highly motivated Associate AI Engineer with hands-on experience building Generat
 | Role | Company | Work |
 | --- | --- | --- |
 | Associate AI Engineer | Whitebox | LiveKit voice agents, Telnyx calling, STT/LLM/TTS pipelines, Natural Language to SQL, computer vision for selfie and CNIC verification |
-| Junior Machine Learning Engineer | Software Alliance | RAG system implementation, camera calibration, perception pipelines, autonomous retail systems, and computer vision tasks for selfie and CNIC verification |
+| Junior Machine Learning Engineer | Software Alliance | RAG system implementation, camera calibration for data preparation in autonomous retail systems |
 | Generative AI Intern | CodeCubics | Crop advisor chatbot, Whisper integration, medical image AI, air quality advisory chatbot |
 
 ---
