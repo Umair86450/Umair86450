@@ -6,11 +6,6 @@
 
 I build production-focused AI systems including real-time voice calling agents, LLM-powered data interfaces, RAG applications, AI chatbots, and machine learning prototypes.
 
-[![GitHub followers](https://img.shields.io/github/followers/Umair86450?style=for-the-badge&logo=github&label=Followers&color=0E7C7B)](https://github.com/Umair86450)
-[![Public Repos](https://img.shields.io/badge/Public%20Repos-29-153243?style=for-the-badge&logo=github)](https://github.com/Umair86450?tab=repositories)
-[![Available for Work](https://img.shields.io/badge/Available%20for-Upwork%20Projects-F4A261?style=for-the-badge)](https://www.upwork.com/)
-[![Email](https://img.shields.io/badge/Email-Contact%20Me-E76F51?style=for-the-badge&logo=gmail&logoColor=white)](mailto:2001muhammadumair@gmail.com)
-
 </div>
 
 ---
@@ -49,21 +44,19 @@ Highly motivated Associate AI Engineer with hands-on experience building Generat
 
 ## Experience
 
-| Role | Company | Focus |
+| Role | Company | Work |
 | --- | --- | --- |
-| Associate AI Engineer | Whitebox | LiveKit voice agents, Telnyx calling, STT/LLM/TTS pipelines, Natural Language to SQL |
-| Junior Machine Learning Engineer | Software Alliance | RAG chatbot development, camera calibration, perception pipelines, autonomous retail systems |
+| Associate AI Engineer | Whitebox | LiveKit voice agents, Telnyx calling, STT/LLM/TTS pipelines, Natural Language to SQL, computer vision for selfie and CNIC verification |
+| Junior Machine Learning Engineer | Software Alliance | Camera calibration, perception pipelines, autonomous retail systems, and computer vision tasks for selfie and CNIC verification |
 | Generative AI Intern | CodeCubics | Crop advisor chatbot, Whisper integration, medical image AI, air quality advisory chatbot |
 
 ---
 
-## CV Projects
+## Projects
 
 | Project | What I built | Related repo |
 | --- | --- | --- |
 | AI Voice Calling Agent | Real-time phone assistant using LiveKit, STT, LLM, TTS, and Telnyx calling workflows | [voice-agent-react](https://github.com/Umair86450/voice-agent-react), [livekit-learning-voice-tutor](https://github.com/Umair86450/livekit-learning-voice-tutor), [voice-agent](https://github.com/Umair86450/voice-agent) |
-| AllaHuAlam | Islamic knowledge assistant with RAG, LangChain, NLP preprocessing, indexing, and retrieval | [corrective-rag](https://github.com/Umair86450/corrective-rag), [chainlit_bot](https://github.com/Umair86450/chainlit_bot) |
-| Unlimit | AI + IoT cashierless retail support work with ReID data preparation, camera calibration, detection, and segmentation pipelines | [AI-Employee-Hackathon](https://github.com/Umair86450/AI-Employee-Hackathon) |
 | Crop Advisor | Agricultural recommendation chatbot using soil, climate, area, season, Whisper STT, and LLM reasoning | [ai-recipe-recommendation-app](https://github.com/Umair86450/ai-recipe-recommendation-app), [ai-travel-assistant](https://github.com/Umair86450/ai-travel-assistant) |
 | KidneyCare AI | CNN-based medical image classification with diagnostic report generation | [kidney-diagnosis-assistant](https://github.com/Umair86450/kidney-diagnosis-assistant) |
 | AirCare Bot | Air quality chatbot using OpenWeather API, AQI analysis, pollutant tracking, and health recommendations | [air-quality-chatbot](https://github.com/Umair86450/air-quality-chatbot) |
@@ -114,10 +107,6 @@ Demo:
 ## GitHub Snapshot
 
 <div align="center">
-
-![Umair's GitHub stats](https://github-readme-stats.vercel.app/api?username=Umair86450&show_icons=true&theme=vue-dark&hide_border=true&rank_icon=github)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Umair86450&layout=compact&theme=vue-dark&hide_border=true)
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=Umair86450&theme=vue-dark&hide_border=true)
 
